@@ -1,0 +1,8 @@
+extends: existence
+message: "Link the file that holds the pin instead of stating '%s'; a copied version goes stale."
+level: warning
+ignorecase: true
+# Raw scope so a version written as inline code is still seen.
+scope: raw
+tokens:
+  - '\b(?:pins?|pinned (?:at|to)|is pinned at)\s+(?:[A-Za-z][\w-]*\s+){0,4}(?:at\s+)?(?:release\s+)?`?v?\d+\.\d+\.\d+'
