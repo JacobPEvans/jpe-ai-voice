@@ -12,3 +12,5 @@ The inline example keeps `40,000` as code.
 ```
 
 The onboarding plan adds a lookback window and an ad hoc pushback.
+
+The role pins Hermes at the version named in its defaults file.

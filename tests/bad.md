@@ -29,3 +29,5 @@ We checked the agent, the fleet and the pipeline.
 Jacob authored the plan while authoring the spec.
 
 We aligned the plan and will align with the team after aligning on scope.
+
+The role pins Hermes `v0.22.5` and the router pins the prompt pack at release `v1.143.0`.
