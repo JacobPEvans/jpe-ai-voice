@@ -74,5 +74,6 @@ Enforced word and punctuation rules live in the Vale style `styles/JacobPEvans/`
 ## Avoid
 
 - AI tells: grand openers, "I'm pleased to share", "robust", "seamless", "leverage", rule-of-three lists, uniform bullets, canned closings.
+- Banned verbs: "audit" (use a specific verb such as "checked", "reviewed", or "verified").
 - Demanding tone: no ALL-CAPS emphasis, no "CRITICAL", no lists of what not to do.
 - Em dashes; use a hyphen or colon.
