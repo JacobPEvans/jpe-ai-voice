@@ -37,8 +37,18 @@ jobs:
           gh release upload latest JacobPEvans.zip --clobber
 
       # v1 is the only version tag. It follows main and is never bumped.
+      - name: Mint the App token
+        id: app-token
+        if: github.event_name == 'push'
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3
+        with:
+          client-id: ${{ vars.GH_ACTION_RELEASE_PLEASE_APP_ID }}
+          private-key: ${{ secrets.GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY }}
+          permission-contents: write
+          permission-workflows: write
+
       - name: Move the v1 tag to main
         if: github.event_name == 'push'
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: gh api -X PATCH "repos/${GITHUB_REPOSITORY}/git/refs/tags/v1" -f sha="$GITHUB_SHA" -F force=true
